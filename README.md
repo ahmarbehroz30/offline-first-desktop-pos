@@ -13,7 +13,94 @@ Built with Rust and React. Money is exact (integer paisa), history is never rewr
 
 > **Work in progress.** RetailIt is still under active development (version 0.1.1, first commit 27 Aug 2026, 49 commits so far). This repository is the public showcase: screenshots, architecture, engineering notes and one code sample. The full source code is private. See [Project status](#project-status) for what is done and what is next.
 
-<!-- SCREENSHOTS -->
+## Screenshots
+
+All screenshots use demo data (shop renamed "Demo Mart"). Light theme first, then dark.
+
+### Light theme
+
+**Dashboard: today's sales, profit, cash in drawer**
+
+![Dashboard: today's sales, profit, cash in drawer](docs/screenshots/light-07-dashboard.jpg)
+
+**Billing: fast cart with keyboard shortcuts, cash or credit (khata)**
+
+![Billing: fast cart with keyboard shortcuts, cash or credit (khata)](docs/screenshots/light-01-billing-cart.jpg)
+
+**Invoice preview with product images**
+
+![Invoice preview with product images](docs/screenshots/light-02-invoice-preview.jpg)
+
+**Products with images, stock and barcodes**
+
+![Products with images, stock and barcodes](docs/screenshots/light-03-products.jpg)
+
+**Add product: image, barcode, pricing and stock in one dialog**
+
+![Add product: image, barcode, pricing and stock in one dialog](docs/screenshots/light-04-new-product.jpg)
+
+**Customers with credit limits**
+
+![Customers with credit limits](docs/screenshots/light-05-customers.jpg)
+
+**Customer ledger (khata)**
+
+![Customer ledger (khata)](docs/screenshots/light-06-customer-ledger.jpg)
+
+**Sale detail**
+
+![Sale detail](docs/screenshots/light-09-sale-detail.jpg)
+
+**Returns: partial refund, back-to-stock choice, reason required**
+
+![Returns: partial refund, back-to-stock choice, reason required](docs/screenshots/light-10-return-dialog.jpg)
+
+**Profit and loss report**
+
+![Profit and loss report](docs/screenshots/light-11-reports-pnl.jpg)
+
+**Item-wise report**
+
+![Item-wise report](docs/screenshots/light-12-reports-items.jpg)
+
+**Khata report: aging of money owed**
+
+![Khata report: aging of money owed](docs/screenshots/light-13-reports-khata.jpg)
+
+**Cash register session**
+
+![Cash register session](docs/screenshots/light-14-cash-register.jpg)
+
+**Backup and restore**
+
+![Backup and restore](docs/screenshots/light-15-backup-restore.jpg)
+
+### Dark theme
+
+**Dashboard (dark)**
+
+![Dashboard (dark)](docs/screenshots/dark-01-dashboard.jpg)
+
+**Products (dark)**
+
+![Products (dark)](docs/screenshots/dark-02-products.jpg)
+
+**Profit and loss (dark)**
+
+![Profit and loss (dark)](docs/screenshots/dark-04-reports-pnl.jpg)
+
+**Category-wise report (dark)**
+
+![Category-wise report (dark)](docs/screenshots/dark-05-reports-category.jpg)
+
+**Khata report (dark)**
+
+![Khata report (dark)](docs/screenshots/dark-06-reports-khata.jpg)
+
+**Cash register (dark)**
+
+![Cash register (dark)](docs/screenshots/dark-07-cash-register.jpg)
+
 
 ## What it does
 
