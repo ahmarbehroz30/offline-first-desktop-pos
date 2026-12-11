@@ -106,7 +106,7 @@ RetailIt targets shops that need billing, stock and credit tracking that keeps w
 **Ahmar Behroz**
 - GitHub: [@ahmarbehroz30](https://github.com/ahmarbehroz30)
 - Email: ahmarbehroz30@gmail.com
-- LinkedIn: <!-- ADD LINKEDIN URL -->
+- LinkedIn: [ahmar-behroz30](https://www.linkedin.com/in/ahmar-behroz30/)
 
 ## License
 
