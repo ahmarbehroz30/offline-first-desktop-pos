@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">RetailIt desktop architecture (local-first)</text>
+
+  <rect x="40" y="55" width="820" height="110" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="60" y="80" font-size="14" font-weight="700" fill="#065f46">UI layer: React 19 + TypeScript + Tailwind 4</text>
+  <rect x="60" y="95" width="120" height="50" rx="8" fill="#fff" stroke="#10b981"/><text x="120" y="125" text-anchor="middle" font-size="13">Billing</text>
+  <rect x="195" y="95" width="120" height="50" rx="8" fill="#fff" stroke="#10b981"/><text x="255" y="125" text-anchor="middle" font-size="13">Inventory</text>
+  <rect x="330" y="95" width="120" height="50" rx="8" fill="#fff" stroke="#10b981"/><text x="390" y="125" text-anchor="middle" font-size="13">Khata ledger</text>
+  <rect x="465" y="95" width="120" height="50" rx="8" fill="#fff" stroke="#10b981"/><text x="525" y="125" text-anchor="middle" font-size="13">Reports hub</text>
+  <rect x="600" y="95" width="120" height="50" rx="8" fill="#fff" stroke="#10b981"/><text x="660" y="125" text-anchor="middle" font-size="13">Cash register</text>
+  <rect x="735" y="95" width="105" height="50" rx="8" fill="#fff" stroke="#10b981"/><text x="787" y="125" text-anchor="middle" font-size="13">Settings</text>
+
+  <line x1="450" y1="165" x2="450" y2="205" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <text x="462" y="190" font-size="12" fill="#475569">typed invoke() calls, stable error codes</text>
+
+  <rect x="40" y="210" width="820" height="150" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="60" y="235" font-size="14" font-weight="700" fill="#1e3a8a">Backend: Rust (Tauri v2), 95 commands, all business rules</text>
+  <rect x="60" y="250" width="150" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="135" y="277" text-anchor="middle" font-size="13">Sales, returns, void</text>
+  <rect x="225" y="250" width="150" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="300" y="277" text-anchor="middle" font-size="13">Reports and aging</text>
+  <rect x="390" y="250" width="150" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="465" y="277" text-anchor="middle" font-size="13">Manager PIN, audit</text>
+  <rect x="555" y="250" width="150" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="630" y="277" text-anchor="middle" font-size="13">Backup and restore</text>
+  <rect x="720" y="250" width="120" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="780" y="277" text-anchor="middle" font-size="13">Licensing</text>
+  <rect x="60" y="305" width="150" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="135" y="332" text-anchor="middle" font-size="13">Archive / lifecycle</text>
+  <rect x="225" y="305" width="150" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="300" y="332" text-anchor="middle" font-size="13">Receipt printing</text>
+  <rect x="390" y="305" width="150" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="465" y="332" text-anchor="middle" font-size="13">Invoice OCR matching</text>
+  <rect x="555" y="305" width="150" height="45" rx="8" fill="#fff" stroke="#3b82f6"/><text x="630" y="332" text-anchor="middle" font-size="13">Purge (typed phrase)</text>
+
+  <line x1="300" y1="360" x2="300" y2="405" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="700" y1="360" x2="700" y2="405" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="40" y="410" width="500" height="85" rx="12" fill="#fefce8" stroke="#eab308" stroke-width="1.5"/>
+  <text x="60" y="435" font-size="14" font-weight="700" fill="#713f12">Local SQLite file (26 migrations)</text>
+  <text x="60" y="458" font-size="12" fill="#475569">Integer paisa money, append-only returns, report indexes,</text>
+  <text x="60" y="476" font-size="12" fill="#475569">daily automatic backups (last 14) + optional extra folder</text>
+
+  <rect x="580" y="410" width="280" height="85" rx="12" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="600" y="435" font-size="14" font-weight="700" fill="#4c1d95">Optional, opt-in</text>
+  <text x="600" y="458" font-size="12" fill="#475569">LLM API for invoice OCR, WhatsApp</text>
+  <text x="600" y="476" font-size="12" fill="#475569">click-to-chat, thermal / A4 printers</text>
+</svg>
